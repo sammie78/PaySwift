@@ -1,0 +1,6 @@
+{
+  "name": "PaySwift",
+  "description": "A secure full-stack payment gateway and checkout portal featuring Safaricom M-Pesa STK Push integration and an interactive visual phone simulator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
